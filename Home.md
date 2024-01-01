@@ -1,2 +1,47 @@
 ![](https://cdn.discordapp.com/attachments/884742414202462219/897782379291234314/IceLogo.fw.png)
 Welcome to the Iceborne Community Edition wiki!
+
+# Installation Guide #
+
+- - - -
+
+# Save File System #
+This instructions are no longer necessary, simply grabbing the [ICE Manager](#ice-manager) should be all that you need to transfer your save file. First install ICE through the manager (on your preferred version), and then simply click Transfer Save.
+
+ICE manages your character data in a separate save file named "SAVEDATA_ICE". The game normally uses the file named "SAVEDATA1000". These are both located in the standard save folder found at: `...\Steam\userdata\<steamId>\582010\remote\`
+
+Because ICE incorporates changes that are not backwards compatible with the base game, it is necessary for us to separate your save data in this way. This system also allows hunters to quickly switch between ICE and vanilla freely without having to swap out save files. If enabled, ICE will automatically use the "SAVEDATA_ICE" save file. Otherwise, your game will continue to use the "SAVEDATA1000" save file as normal.
+
+As always, it is recommended to make backups of your saves. It only takes one mistake to lose all your save data.
+
+## Creating Your ICE Save File ##
+If you boot up the game with ICE enabled for the first time and it says no save data detected, but you want to use your existing character data, then just follow these steps:
+1. Hit yes to create a new ICE save but DON'T select a language.
+2. If you want to start a new save file, then continue with the setup process in-game and skip the rest of the steps. Otherwise, continue with step 3.
+3. Close the game after the game creates the save file but before selecting a language.
+4. Navigate to your save folder at `...\Steam\userdata\<steamid>\582010\remote\`.
+5. Delete the "SAVEDATA_ICE" file that's in that folder.
+6. Make a copy of your "SAVEDATA1000" file and rename that copy to "SAVEDATA_ICE"
+7. Start the game again.
+
+## Updating Your ICE Save File ##
+If you've continued to play on your vanilla save and want to overwrite your ICE save progress, then follow these steps:
+1. Remove "SAVEDATA_ICE" if it exists (or throw it into another folder for safe keeping).
+2. Make a new copy of "SAVEDATA1000".
+3. Rename that copy to "SAVEDATA_ICE".
+
+## Photo Data ##
+ICE currently does not isolate photo/image data. As such, if you do use the in-game photo feature, make sure to backup the 3 photo data files in your save folder at `...\Steam\userdata\<steamid>\582010\remote\`. If the game detects a mismatch between your save file and your photo data, it will ask to create a new one, which would delete your photo data in the process.
+
+- - - -
+
+# Known Issues #
+
+## Language Support ##
+ICE currently only officially supports English language for text. You can use any voice language you prefer though.
+
+## Incorrect Text / Descriptions ##
+Much of the text found in ICE has not yet been updated to reflect changes made to the game. Our primary focus is on testing gameplay changes first, in an effort to avoid losing time and effort to keep descriptions up-to-date as we try different changes. Once we're further in development, we'll put more effort into covering changes we've made, and also updating descriptions from the game that are inaccurate or ambigious.
+
+## Photo Data ##
+ICE currently does not isolate photo/image data. As such, if you do use the in-game photo feature, make sure to backup the 3 photo data files in your save folder at `...\Steam\userdata\<steamid>\582010\remote\`. If the game detects a mismatch between your save file and your photo data, it will ask to create a new one, which would delete your photo data in the process.
