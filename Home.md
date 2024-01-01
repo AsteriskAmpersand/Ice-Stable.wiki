@@ -2,6 +2,7 @@
 Welcome to the Iceborne Community Edition wiki! This page covers a few important topics for ICE because ICE is not a typical MHW mod!
 
 # Installation #
+Instructions for installing ICE can be found on the pages below:
 - [ICE Manager](https://github.com/AsteriskAmpersand/Ice-Stable/wiki/Installation-Guide:-ICE-Manager)
 - [Manual Install (Old)](https://github.com/AsteriskAmpersand/Ice-Stable/wiki/Installation-Guide:-Manual-(Old))
 
@@ -14,7 +15,7 @@ Because ICE incorporates changes that are not backwards compatible with the base
 
 As always, it is recommended to make backups of your saves. It only takes one mistake to lose all your save data.
 
-## Creating Your ICE Save File ##
+## Creating Your ICE Save File (Manual Install Only) ##
 If you boot up the game with ICE enabled for the first time and it says no save data detected, but you want to use your existing character data, then just follow these steps:
 1. Hit yes to create a new ICE save but DON'T select a language.
 2. If you want to start a new save file, then continue with the setup process in-game and skip the rest of the steps. Otherwise, continue with step 3.
@@ -24,8 +25,8 @@ If you boot up the game with ICE enabled for the first time and it says no save 
 6. Make a copy of your "SAVEDATA1000" file and rename that copy to "SAVEDATA_ICE"
 7. Start the game again.
 
-## Updating Your ICE Save File ##
-If you've continued to play on your vanilla save and want to overwrite your ICE save progress, then follow these steps:
+## Updating Your ICE Save File (Manual Install Only) ##
+If you've continued to play on your vanilla save and want to remove your ICE save progress, then follow these steps:
 1. Remove "SAVEDATA_ICE" if it exists (or throw it into another folder for safe keeping).
 2. Make a new copy of "SAVEDATA1000".
 3. Rename that copy to "SAVEDATA_ICE".
