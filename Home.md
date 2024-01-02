@@ -17,7 +17,7 @@ Because ICE incorporates changes that are not backwards compatible with the base
 
 As always, it is recommended to make backups of your saves. It only takes one mistake to lose all your save data.
 
-## Creating Your ICE Save File ##
+## Creating ICE Save File ##
 If you boot up the game with ICE enabled for the first time and see the message "No Iceborne Community Edition save data exists", but you want to use your existing character data, then just follow these steps:
 <table>
   <tr>
