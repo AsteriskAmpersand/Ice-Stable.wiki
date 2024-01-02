@@ -26,18 +26,17 @@ If you boot up the game with ICE enabled for the first time and see the message 
   <tr>
     <td>
       <ol>
-        <li>While the game is closed, press `Import: Save` in ICE Manager.</li>
-        <li>Start the game.</li>
+        <li>Exit the game if MHW is running.</li>
+        <li>Press <code>Import: Save</code> in ICE Manager.</li>
       </ol>
     </td>
     <td>
       <ol>
-        <li>Hit `Yes` to create a new ICE save, but DON'T select a language.</li>
+        <li>Hit <code>Yes</code> to create a new ICE save, but DON'T select a language.</li>
         <li>Close the game after the game creates the save file but before selecting a language.</li>
-        <li>Navigate to your save folder at `...\Steam\userdata\<steamid>\582010\remote\`.</li>
+        <li>Navigate to your save folder at <code>...\Steam\userdata\<steamid>\582010\remote\</code>.</li>
         <li>Delete the "SAVEDATA_ICE" file that's in that folder.</li>
         <li>Make a new copy of your "SAVEDATA1000" file and rename that copy to "SAVEDATA_ICE"</li>
-        <li>Start the game again.</li>
       </ol>
     </td>
   </tr>
@@ -53,7 +52,7 @@ If you've continued to play on your vanilla save and want to remove your ICE sav
     <td>
       <ol>
         <li>Exit the game if MHW is running.</li>
-        <li>Press `Import: Save` in ICE Manager.</li>
+        <li>Press <code>Import: Save</code> in ICE Manager.</li>
       </ol>
     </td>
     <td>
