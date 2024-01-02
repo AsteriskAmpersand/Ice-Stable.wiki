@@ -2,7 +2,7 @@
 Welcome to the Iceborne Community Edition wiki! ICE is not a typical MHW mod, but the information below should help you get started!
 
 # Installation #
-Instructions for installing ICE can be found on the pages below:
+Instructions for installing ICE can be found on the pages below. It is recommended to use the ICE Manager to simplify the install process. But the guide for Manual installation exists if you run into trouble with the ICE Manager.
 - [ICE Manager](https://github.com/AsteriskAmpersand/Ice-Stable/wiki/Installation-Guide:-ICE-Manager)
 - [Manual Install (Old)](https://github.com/AsteriskAmpersand/Ice-Stable/wiki/Installation-Guide:-Manual-(Old))
 
