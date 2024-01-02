@@ -17,15 +17,31 @@ Because ICE incorporates changes that are not backwards compatible with the base
 
 As always, it is recommended to make backups of your saves. It only takes one mistake to lose all your save data.
 
-## Creating Your ICE Save File (Manual Install Only) ##
-If you boot up the game with ICE enabled for the first time and it says no save data detected, but you want to use your existing character data, then just follow these steps:
-1. Hit yes to create a new ICE save but DON'T select a language.
-2. If you want to start a new save file, then continue with the setup process in-game and skip the rest of the steps. Otherwise, continue with step 3.
-3. Close the game after the game creates the save file but before selecting a language.
-4. Navigate to your save folder at `...\Steam\userdata\<steamid>\582010\remote\`.
-5. Delete the "SAVEDATA_ICE" file that's in that folder.
-6. Make a copy of your "SAVEDATA1000" file and rename that copy to "SAVEDATA_ICE"
-7. Start the game again.
+## Creating Your ICE Save File ##
+If you boot up the game with ICE enabled for the first time and see the message "No Iceborne Community Edition save data exists", but you want to use your existing character data, then just follow these steps:
+<table>
+  <tr>
+    <th>ICE Manager</th>
+    <th>Manual</th></tr>
+  <tr>
+    <td>
+      <ol>
+        <li>While the game is closed, press `Import: Save`.</li>
+        <li>Start the game.</li>
+      </ol>
+    </td>
+    <td>
+      <ol>
+        <li>Hit `Yes` to create a new ICE save, but DON'T select a language.</li>
+        <li>Close the game after the game creates the save file but before selecting a language.</li>
+        <li>Navigate to your save folder at `...\Steam\userdata\<steamid>\582010\remote\`.</li>
+        <li>Delete the "SAVEDATA_ICE" file that's in that folder.</li>
+        <li>Make a new copy of your "SAVEDATA1000" file and rename that copy to "SAVEDATA_ICE"</li>
+        <li>Start the game again.</li>
+      </ol>
+    </td>
+  </tr>
+</table>
 
 ## Updating Your ICE Save File (Manual Install Only) ##
 If you've continued to play on your vanilla save and want to remove your ICE save progress, then follow these steps:
