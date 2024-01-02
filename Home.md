@@ -1,5 +1,5 @@
 ![](https://cdn.discordapp.com/attachments/884742414202462219/897782379291234314/IceLogo.fw.png)
-Welcome to the Iceborne Community Edition wiki! ICE is not a typical MHW mod, but the information below should help you get setup quickly!
+Welcome to the Iceborne Community Edition wiki! ICE is not a typical MHW mod, but the information below should help you get started!
 
 # Installation #
 Instructions for installing ICE can be found on the pages below:
