@@ -26,7 +26,7 @@ If you boot up the game with ICE enabled for the first time and see the message 
   <tr>
     <td>
       <ol>
-        <li>While the game is closed, press `Import: Save`.</li>
+        <li>While the game is closed, press `Import: Save` in ICE Manager.</li>
         <li>Start the game.</li>
       </ol>
     </td>
