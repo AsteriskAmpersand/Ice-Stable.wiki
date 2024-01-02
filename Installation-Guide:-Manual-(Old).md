@@ -2,7 +2,7 @@
 
 # First Time Installation #
 Follow these steps if you've never installed ICE before:
-1. Install Stracker's Loader and all it's prerequisites found here: <https://www.nexusmods.com/monsterhunterworld/mods/1982/>
+1. Install Stracker's Loader and all its prerequisites. It can be found at [Nexus Mods](https://www.nexusmods.com/monsterhunterworld/mods/1982/).
 2. On this Github page, click on the green "Code" button and then "Download ZIP".
 3. Extract the contents of the ZIP file to a temporary location (Desktop, Downloads, etc).
 4. Copy all the contents within the "ice-stable-main" (or "ice-experimental-main") folder directly to your root Monster Hunter World install folder (default path is `...\Steam\steamapps\common\Monster Hunter World\`. You have the right folder if "MonsterHunterWorld.exe" exists in that folder).
