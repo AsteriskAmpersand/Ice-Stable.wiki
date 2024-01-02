@@ -13,7 +13,7 @@ Instructions for installing ICE can be found on the pages below:
 # Save File System #
 ICE manages your character data in a separate save file named "SAVEDATA_ICE". The game normally uses the file named "SAVEDATA1000". These are both located in the standard save folder found at: `...\Steam\userdata\<steamId>\582010\remote\`
 
-Because ICE incorporates changes that are not backwards compatible with the base game, it is necessary for us to separate your save data in this way. This system also allows hunters to quickly switch between ICE and vanilla freely without having to swap out save files. If enabled, ICE will automatically use the "SAVEDATA_ICE" save file. Otherwise, your game will continue to use the "SAVEDATA1000" save file as normal.
+Because ICE incorporates changes that are not backwards compatible with the base game, it is necessary for us to separate your save data in this way. This system also allows hunters to quickly switch between ICE and vanilla freely without having to swap out save files. While ICE is enabled, MHW will automatically use the "SAVEDATA_ICE" save file. Otherwise, MHW will continue to use the "SAVEDATA1000" save file as normal.
 
 As always, it is recommended to make backups of your saves. It only takes one mistake to lose all your save data.
 
