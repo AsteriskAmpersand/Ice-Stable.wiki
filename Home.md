@@ -13,9 +13,9 @@ Instructions for installing ICE can be found on the pages below:
 # Save File System #
 ICE manages your character data in a separate save file named "SAVEDATA_ICE". The game normally uses the file named "SAVEDATA1000". These are both located in the standard save folder found at: `...\Steam\userdata\<steamId>\582010\remote\`
 
-Because ICE incorporates changes that are not backwards compatible with the base game, it is necessary for us to separate your save data in this way. This system also allows hunters to quickly switch between ICE and vanilla freely without having to swap out save files. While ICE is enabled, MHW will automatically use the "SAVEDATA_ICE" save file. Otherwise, MHW will continue to use the "SAVEDATA1000" save file as normal.
+Because ICE incorporates changes that are not backwards compatible with the base game, it is necessary for us to separate your save data in this way. This system also allows hunters to quickly switch between ICE and vanilla freely without having to swap out save files. While ICE is enabled, MHW will automatically use the "SAVEDATA_ICE" save file. Otherwise, MHW will continue to use the "SAVEDATA1000" save file as normal. Both save files are supported through Steam Cloud.
 
-As always, it is recommended to make backups of your saves. It only takes one mistake to lose all your save data.
+As always, it is recommended to make backups of your saves regularly. It only takes one accident or mistake to lose all your save data!
 
 ## Creating ICE Save File ##
 If you boot up the game with ICE enabled for the first time and see the message "No Iceborne Community Edition save data exists", but you want to use your existing character data, then just follow these steps:
