@@ -28,9 +28,3 @@ ICE supports easy on/off in case you want to switch back and forth between mods.
 If you want to uninstall ICE:
 - (Easy Version) In the Monster Hunter World folder, delete the main ICE folder.
 - (Full Version) In the Monster Hunter World folder, delete the main ICE folder, cryptbase.dll, loader.dll, ice_managed_code.dll. Then reinstall Stracker's Loader if you need it for other mods: <https://www.nexusmods.com/monsterhunterworld/mods/1982/>
-
-# Installing Other Mods with ICE #
-If you want to install mods alongside ICE, we strongly recommend hunters stick with cosmetic/visual mods only. Gameplay mods will likely cause conflicts and compatibility issues. If you do wish to try gameplay mods at your own risk, we ask you to be considerate of other hunters and play offline only, just like you would without ICE.
-1. Install mods in the `...\Monster Hunter World\ICE\ntPC\` folder. This ntPC folder is used instead of nativePC, while ICE is enabled.
-2. Similarly, plugins are installed in the `...\Monster Hunter World\ICE\ntPC\plugins\` folder.
-While ICE is enabled, mods and plugins are only loaded from the above folders. This allows you to manage your mods for ICE separately.
