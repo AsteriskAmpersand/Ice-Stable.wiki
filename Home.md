@@ -43,7 +43,7 @@ If you boot up the game with ICE enabled for the first time and see the message 
   </tr>
 </table>
 
-## Re-basing Your ICE Save File ##
+## Transferring Vanilla Save to ICE ##
 If you've continued to play on your vanilla save and want to remove your ICE save progress, then follow these steps:
 <table>
   <tr>
@@ -71,7 +71,7 @@ If you've continued to play on your vanilla save and want to remove your ICE sav
 Transferring an ICE save file back to vanilla MHW is not recommended, due to future planned ICE-exclusive content that could cause compatibility issues. However, for the time being, it is possible to transfer your save. Make sure to make back-ups of both files before hand in case there are issues and you need to revert back to your original "SAVEDATA1000" vanilla save file. To do so, follow the manual steps in the section above, but make a copy of "SAVEDATA_ICE" instead to overwrite "SAVEDATA1000". 
 
 ## Photo Data ##
-ICE currently does not isolate photo/image data. As such, if you do use the in-game photo feature, make sure to backup the 3 photo data files in your save folder at `...\Steam\userdata\<steamid>\582010\remote\`. If the game detects a mismatch between your save file and your photo data, it will ask to create a new one, which would delete your photo data in the process.
+ICE currently does not manage photo/image data. As such, if you do use the in-game photo feature, make sure to backup the 3 photo data files in your save folder at `...\Steam\userdata\<steamid>\582010\remote\`. If the game detects a mismatch between your save file and your photo data, it will ask to create a new one, which would delete your photo data in the process.
 
 <br/><br/><br/><br/><br/>
 
@@ -90,10 +90,18 @@ While ICE is enabled, mods and plugins are only loaded from the above folders. T
 # Known Issues #
 
 ## Language Support ##
-ICE currently only officially supports English language for text. You can use any voice language you prefer though.
+ICE currently only officially supports English language for text. Some modified text in other languages may appear in English to help indicate the vanilla description is no longer accurate for ICE.
+
+Choosing a different language for voices will not cause issues with ICE.
 
 ## Incorrect Text / Descriptions ##
 Much of the text found in ICE has not yet been updated to reflect changes made to the game. Our primary focus is on testing gameplay changes first, in an effort to avoid losing time and effort to keep descriptions up-to-date as we try different changes. Once we're further in development, we'll put more effort into covering changes we've made, and also updating descriptions from the game that are inaccurate or ambiguous.
 
 ## Photo Data ##
 ICE currently does not isolate photo/image data. As such, if you do use the in-game photo feature, make sure to backup the 3 photo data files in your save folder at `...\Steam\userdata\<steamid>\582010\remote\`. If the game detects a mismatch between your save file and your photo data, it will ask to create a new one, which would delete your photo data in the process.
+
+## FAT32 Support ##
+ICE will not currently work correctly on FAT32 storage devices without a workaround. Drop by our Discord `#tech-support` channel to see further instructions.
+
+## Steam Deck / Linux Support ##
+ICE has components which do not natively work with Linux (and by extension the Steam Deck). ICE's Development Team does not provide (or intends to provide) support for these setups. However, an unofficial unsupported patch can be found on our Discord in `#unsupported-patches` channel⁠. Make sure to follow the instructions carefully. We do not take responsibility for issues potentially stemming from this setup. When reporting any issues or bugs please note you are using an unsupported setup.
