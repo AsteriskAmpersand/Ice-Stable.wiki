@@ -36,6 +36,13 @@ ICE currently does not isolate photo/image data. As such, if you do use the in-g
 
 - - - -
 
+# Installing Other Mods #
+ICE supports additional mods through the `...\ICE\ntPC\` folder, similar to the `nativePC` folder. Simply drag files and folders into `ntPC` the same way you would for `nativePC`.
+
+Due to the expansive nature of ICE, many gameplay mods will not be compatible with ICE due to file conflicts. It is recommended to only install cosmetic or visual mods to avoid conflicts and compatibility issues.
+
+- - - -
+
 # Known Issues #
 
 ## Language Support ##
