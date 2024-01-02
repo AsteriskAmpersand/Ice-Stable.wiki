@@ -6,6 +6,8 @@ Instructions for installing ICE can be found on the pages below:
 - [ICE Manager](https://github.com/AsteriskAmpersand/Ice-Stable/wiki/Installation-Guide:-ICE-Manager)
 - [Manual Install (Old)](https://github.com/AsteriskAmpersand/Ice-Stable/wiki/Installation-Guide:-Manual-(Old))
 
+<br/><br/><br/><br/><br/>
+
 - - - -
 
 # Save File System #
@@ -34,6 +36,8 @@ If you've continued to play on your vanilla save and want to remove your ICE sav
 ## Photo Data ##
 ICE currently does not isolate photo/image data. As such, if you do use the in-game photo feature, make sure to backup the 3 photo data files in your save folder at `...\Steam\userdata\<steamid>\582010\remote\`. If the game detects a mismatch between your save file and your photo data, it will ask to create a new one, which would delete your photo data in the process.
 
+<br/><br/><br/><br/><br/>
+
 - - - -
 
 # Installing Other Mods #
@@ -41,6 +45,8 @@ Due to the expansive nature of ICE, many gameplay mods will not be compatible wi
 1. Install mods in the `...\Monster Hunter World\ICE\ntPC\` folder. This ntPC folder is used instead of nativePC, while ICE is enabled.
 2. Similarly, plugins are installed in the `...\Monster Hunter World\ICE\ntPC\plugins\` folder.
 While ICE is enabled, mods and plugins are only loaded from the above folders. This allows you to manage your mods for ICE separately.
+
+<br/><br/><br/><br/><br/>
 
 - - - -
 
