@@ -6,6 +6,12 @@ Instructions for installing ICE can be found on the pages below. It is recommend
 - [ICE Manager](https://github.com/AsteriskAmpersand/Ice-Stable/wiki/Installation-Guide:-ICE-Manager)
 - [Manual Install (Old)](https://github.com/AsteriskAmpersand/Ice-Stable/wiki/Installation-Guide:-Manual-(Old))
 
+## FAT32 Support ##
+ICE will not currently work correctly on FAT32 storage devices without a workaround. Drop by our Discord `#tech-support` channel to see further instructions.
+
+## Steam Deck / Linux Support ##
+ICE has components which do not natively work with Linux (and by extension the Steam Deck). ICE's Development Team does not provide (or intends to provide) support for these setups. However, an unofficial unsupported patch can be found on our Discord in `#unsupported-patches` channel⁠ that can be used when performing a Manual installation. Make sure to follow the instructions carefully. We do not take responsibility for issues potentially stemming from this setup. When reporting any issues or bugs please note you are using an unsupported setup.
+
 <br/><br/><br/><br/><br/>
 
 - - - -
@@ -98,9 +104,3 @@ Much of the text found in ICE has not yet been updated to reflect changes made t
 
 ## Photo Data ##
 ICE currently does not isolate photo/image data. As such, if you do use the in-game photo feature, make sure to backup the 3 photo data files in your save folder at `...\Steam\userdata\<steamid>\582010\remote\`. If the game detects a mismatch between your save file and your photo data, it will ask to create a new one, which would delete your photo data in the process.
-
-## FAT32 Support ##
-ICE will not currently work correctly on FAT32 storage devices without a workaround. Drop by our Discord `#tech-support` channel to see further instructions.
-
-## Steam Deck / Linux Support ##
-ICE has components which do not natively work with Linux (and by extension the Steam Deck). ICE's Development Team does not provide (or intends to provide) support for these setups. However, an unofficial unsupported patch can be found on our Discord in `#unsupported-patches` channel⁠. Make sure to follow the instructions carefully. We do not take responsibility for issues potentially stemming from this setup. When reporting any issues or bugs please note you are using an unsupported setup.
