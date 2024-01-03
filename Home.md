@@ -75,7 +75,7 @@ If you've continued to play on your vanilla save and want to remove your ICE sav
 ## Transferring ICE Save to Vanilla ##
 Transferring an ICE save file back to vanilla MHW is not recommended, due to future planned ICE-exclusive content that could cause compatibility issues. However, for the time being, it is possible to transfer your save. Make sure to first make back-ups of both files, in case there are issues and you need to revert back to your original "SAVEDATA1000" vanilla save file. To do so, follow the manual steps in the section above, but make a copy of "SAVEDATA_ICE" instead to overwrite "SAVEDATA1000". 
 
-## Photo Data ##
+## Photo Data Incompatibility ##
 ICE currently does not manage photo/image data. As such, if you do use the in-game photo feature, make sure to backup the 3 photo data files in your save folder at `...\Steam\userdata\<steamid>\582010\remote\`. If the game detects a mismatch between your save file and your photo data, it will ask to create a new one, which would delete your photo data in the process.
 
 <br/><br/><br/><br/><br/>
@@ -102,5 +102,5 @@ Choosing a different language for voices will not cause issues with ICE.
 ## Incorrect Text / Descriptions ##
 Much of the text found in ICE has not yet been updated to reflect changes made to the game. Our primary focus is on testing gameplay changes first, in an effort to avoid losing time and effort to keep descriptions up-to-date as we try different changes. Once we're further in development, we'll put more effort into covering changes we've made, and also updating descriptions from the game that are inaccurate or ambiguous.
 
-## Photo Data ##
+## Photo Data Incompatibility ##
 ICE currently does not isolate photo/image data. As such, if you do use the in-game photo feature, make sure to backup the 3 photo data files in your save folder at `...\Steam\userdata\<steamid>\582010\remote\`. If the game detects a mismatch between your save file and your photo data, it will ask to create a new one, which would delete your photo data in the process.
