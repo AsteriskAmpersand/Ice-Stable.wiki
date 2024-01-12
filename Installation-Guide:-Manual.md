@@ -26,5 +26,9 @@ ICE supports easy on/off in case you want to switch back and forth between mods.
 
 # Uninstallation #
 If you want to uninstall ICE:
-- (Easy Version) In the Monster Hunter World folder, delete the main ICE folder.
-- (Full Version) In the Monster Hunter World folder, delete the main ICE folder, cryptbase.dll, loader.dll, ice_managed_code.dll. Then reinstall Stracker's Loader if you need it for other mods: <https://www.nexusmods.com/monsterhunterworld/mods/1982/>
+1. In the "Monster Hunter World\" folder, delete the following:
+  - "ICE" folder
+  - cryptbase.dll
+  - loader.dll
+  - ice_managed_code.dll
+2. (Optional) If you were using Stracker's Loader prior to ICE, reinstall it as normal: <https://www.nexusmods.com/monsterhunterworld/mods/1982/>
