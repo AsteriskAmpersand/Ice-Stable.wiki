@@ -22,7 +22,6 @@ Follow these steps if you want to grab the latest version of ICE:
 ICE supports easy on/off in case you want to switch back and forth between mods.
 - If you want to disable ICE: Rename the main ICE folder to anything else.
 - If you want to re-enable ICE: Rename the main ICE folder back to "ICE"
-- If you want to reinstall ICE just download from repo and unzip into MHW.exe folder
 
 # Uninstallation #
 If you want to uninstall ICE, perform the following steps. This will not delete your ICE save progress.
