@@ -6,11 +6,7 @@ Instructions for installing ICE can be found on the pages below. It is recommend
 - [ICE Manager (Windows Only)](https://github.com/AsteriskAmpersand/Ice-Stable/wiki/Installation-Guide:-ICE-Manager)
 - [Manual Install](https://github.com/AsteriskAmpersand/Ice-Stable/wiki/Installation-Guide:-Manual)
 
-## FAT32 Support ##
-ICE will not currently work correctly on FAT32 storage devices without a workaround. Drop by our Discord `#tech-support` channel to see further instructions.
-
-## Steam Deck / Linux Support ##
-ICE has components which do not natively work with Linux (and by extension the Steam Deck). ICE's Development Team does not provide (or intends to provide) support for these setups. However, an unofficial unsupported patch can be found on our Discord in `#unsupported-patches` channel⁠ that can be used when performing a Manual installation. Make sure to follow the instructions carefully. We do not take responsibility for issues potentially stemming from this setup. When reporting any issues or bugs please note you are using an unsupported setup.
+If you are using a Linux / Steam Deck or have MHW installed on a FAT32/ExFAT hard drive, an additional workaround is needed after installing ICE. More details can be found on the [Troubleshooting](https://github.com/AsteriskAmpersand/Ice-Stable/wiki/Troubleshooting) page.
 
 <br/><br/><br/><br/><br/>
 
