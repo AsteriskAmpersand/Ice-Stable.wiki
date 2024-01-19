@@ -7,7 +7,7 @@ ICE has components which do not natively work on Linux (and by extension, the St
 When running MHW in Admin Mode, the following error can appear:
 > [ERROR:00-04-00] ICE needs the game to run in administrator mode when started for the first time. Please run as administrator on the first ICE boot or enable Developer Mode.
 
-This error is caused by one of the following scenarios:
+This error is caused by one of the following scenarios (click to expand):
 <details>
   <summary>Outdated Mod Files</summary>
   The following files may remain from old installs of ICE or Stracker's Loader. If they exist in the <code>Monster Hunter World</code> folder, delete them.
